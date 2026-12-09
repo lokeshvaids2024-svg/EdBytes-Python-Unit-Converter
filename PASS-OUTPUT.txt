@@ -1,0 +1,6 @@
+PASS - 100 C converts to 212 F
+PASS - 1 km converts to about 0.621371 miles
+PASS - 1 kg converts to about 2.20462 pounds
+PASS - conversion functions print nothing
+PASS - zero km and zero kg convert to zero
+PASS - minus 40 C converts to minus 40 F
